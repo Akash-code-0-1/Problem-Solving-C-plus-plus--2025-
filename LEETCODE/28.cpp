@@ -1,6 +1,5 @@
 #include <bits/stdc++.h>
 using namespace std;
-
 class Solution
 {
 public:
@@ -37,7 +36,6 @@ public:
     int strStr(string haystack, string needle)
     {
         if(needle=="") return 0;
-
         vector<int> lps = computeLPS(needle);
         int i = 0, j = 0;
 

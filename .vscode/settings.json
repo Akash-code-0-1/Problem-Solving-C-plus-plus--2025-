@@ -147,5 +147,6 @@
     "stop_token": "cpp",
     "syncstream": "cpp",
     "variant": "cpp"
-  }
+  },
+  "C_Cpp.default.compilerPath": "C:/MinGW/bin/gcc.exe"
 }
